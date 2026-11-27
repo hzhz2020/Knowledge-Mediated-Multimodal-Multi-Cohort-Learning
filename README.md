@@ -1,2 +1,3 @@
-# Knowledge-Graph-Guided-Multi-Cohort-Integration
-Source codes for "Knowledge-Graph-Guided Multi-Cohort Integration Across Mismatched Modality Spaces for Cognitive Phenotype Learning and Real-World Extension"
+# Knowledge–Mediated Multimodal Multi-Cohort Learning for Cognitive Phenotyping Across Disease-focused Cohorts and Real-World Populations
+
+Source codes for "Knowledge–Mediated Multimodal Multi-Cohort Learning for Cognitive Phenotyping Across Disease-focused Cohorts and Real-World Populations"
